@@ -1,0 +1,64 @@
+/* Header */
+header{
+    text-align: center;
+
+}
+
+/* Styles the overall table */
+table{
+    border: 2px solid black;
+    border-collapse: collapse;
+    width: 100%;
+    margin: auto;
+    text-align: center;
+}
+
+/* Styles the header part name/desc/loc */
+thead{
+    background-color: #fdffc6;
+    color: rgb(0, 0, 0);
+}
+
+/* Thickness of lines */
+th, td{
+    border: 2px solid black;
+    padding: 10px;
+}
+
+
+/* Make the Columns change color */
+#spots-table tbody tr:nth-child(even){
+    background-color: #dbdbdb;
+}
+
+/* Styles the Open button */
+.map-btn {
+    background-color: #3e73d4;
+    border : none;
+    border-color: rgb(247, 247, 247);
+    color: rgb(255, 255, 255);
+    padding: 10px 24px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+    border-radius: 12px;
+}
+
+/* Make button other color when hovered */
+.map-btn:hover {
+    background-color: #2a5bb0;
+}
+
+/* Set length of each row*/
+.name{
+    width: 15%;
+}
+.description{
+    width: 50%;
+}
+.link{
+    width: 35%;
+}
